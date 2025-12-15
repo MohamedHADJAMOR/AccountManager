@@ -1,0 +1,17 @@
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/bin/Debug/net9.0/AccountManagement.Infrastructure.deps.json
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/bin/Debug/net9.0/AccountManagement.Infrastructure.dll
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/bin/Debug/net9.0/AccountManagement.Infrastructure.pdb
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/bin/Debug/net9.0/AccountManagement.Application.dll
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/bin/Debug/net9.0/AccountManagement.Domain.dll
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/bin/Debug/net9.0/AccountManagement.Domain.pdb
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/bin/Debug/net9.0/AccountManagement.Application.pdb
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountManagement.Infrastructure.csproj.AssemblyReference.cache
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountManagement.Infrastructure.AssemblyInfoInputs.cache
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountManagement.Infrastructure.AssemblyInfo.cs
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountManagement.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountM.7C1705EF.Up2Date
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountManagement.Infrastructure.dll
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/refint/AccountManagement.Infrastructure.dll
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/AccountManagement.Infrastructure.pdb
+/Users/hadjamor/Documents/workspace/2025/AccountManager/AccountManagement.Infrastructure/obj/Debug/net9.0/ref/AccountManagement.Infrastructure.dll
